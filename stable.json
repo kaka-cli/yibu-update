@@ -1,7 +1,7 @@
 {
-  "version": "1.6.1",
-  "installerUrl": "https://github.com/kaka-cli/yibu-update/releases/download/v1.6.1/Yibu-Setup-1.6.1-x64.exe",
-  "sha256": "23172A2B6A5B5C75179D943E05C1527BA16F4EAA62FEAD38B58CDEBCAB977CBE",
-  "releaseNotes": "双版本导出完成后，分别从 H.264 和 H.265 成品还原画面与遮罩，自动生成两条固定背景预览。1080×1080 礼物原比例居中，上下各留 420 像素。命令行结果新增 previewPath，表格批次的预览不进入交付压缩包。",
+  "version": "1.6.2",
+  "installerUrl": "https://github.com/kaka-cli/yibu-update/releases/download/v1.6.2/Yibu-Setup-1.6.2-x64.exe",
+  "sha256": "F92AB51C6847DFD7A55D334BC94587C7BED4E64DDDD200DB7C681C4EAB943AD7",
+  "releaseNotes": "安装和首次升级默认启用 Codex 集成。把视频或文件夹交给 Codex，说「用一步转换」即可使用，无需另装技能。可在安装向导中取消勾选，后续更新会记住选择。",
   "mandatory": false
 }
