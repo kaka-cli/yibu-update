@@ -1,7 +1,7 @@
 {
-  "version": "1.5.2",
-  "installerUrl": "https://github.com/kaka-cli/yibu-update/releases/download/v1.5.2/Yibu-Setup-1.5.2-x64.exe",
-  "sha256": "A5C1A1F63833CD712CD8A4F50025F823793764C8BCC917A914450B44BD8987E4",
-  "releaseNotes": "体积上限增加 1.5 MB；移除 CRF 控件，视频体积变大，也会更清晰。",
+  "version": "1.6.1",
+  "installerUrl": "https://github.com/kaka-cli/yibu-update/releases/download/v1.6.1/Yibu-Setup-1.6.1-x64.exe",
+  "sha256": "23172A2B6A5B5C75179D943E05C1527BA16F4EAA62FEAD38B58CDEBCAB977CBE",
+  "releaseNotes": "双版本导出完成后，分别从 H.264 和 H.265 成品还原画面与遮罩，自动生成两条固定背景预览。1080×1080 礼物原比例居中，上下各留 420 像素。命令行结果新增 previewPath，表格批次的预览不进入交付压缩包。",
   "mandatory": false
 }
